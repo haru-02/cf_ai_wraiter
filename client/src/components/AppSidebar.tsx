@@ -48,8 +48,7 @@ export function AppSidebar({
         />
       </SidebarContent>
       <SidebarFooter>
-        <Button onClick={handleNewFileButtonClick}>New File</Button>{" "}
-        {/* Use the new combined handler */}
+        <Button onClick={handleNewFileButtonClick}>New File</Button>
       </SidebarFooter>
     </Sidebar>
   );
