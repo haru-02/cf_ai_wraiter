@@ -21,6 +21,7 @@ build
 .env*.local
 .env.development
 .env.production
+docs
 
 # logs
 npm-debug.log*
